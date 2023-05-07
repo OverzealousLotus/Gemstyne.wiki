@@ -1,3 +1,1 @@
------
-
-<h4>@OverzealousLotus</h4>
+<h4>Written and maintained by, @OverzealousLotus</h4>
